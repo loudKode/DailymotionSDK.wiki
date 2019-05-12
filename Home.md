@@ -39,9 +39,9 @@ If frm.ShowDialog = DialogResult.OK AndAlso Not String.IsNullOrEmpty(frm.FileNam
 End If
 ```
 ```vb.net
-            Dim ScopStr As String = String.Join(" ", [Enum].GetValues(GetType(DailymotionSDK.GetToken.ScopesEnum)).Cast(Of DailymotionSDK.GetToken.ScopesEnum)().Select(Function(x) x.ToString()).ToArray())
-            Dim thUrl = DailymotionSDK.GetToken.By_AddressBar("xxxxxxx65b06", ScopStr)
-            Return thUrl.ToString
+Dim ScopStr As String = String.Join(" ", [Enum].GetValues(GetType(DailymotionSDK.GetToken.ScopesEnum)).Cast(Of DailymotionSDK.GetToken.ScopesEnum)().Select(Function(x) x.ToString()).ToArray())
+Dim thUrl = DailymotionSDK.GetToken.By_AddressBar("xxxxxxx65b06", ScopStr)
+Return thUrl.ToString
 ```
 ```vb.net
 Dim RSLT = Await Clnt.GetVideoDirectLink("xu7heg")
