@@ -15,7 +15,7 @@ Dim RSLT = Await Clnt.ListVideos("x268d4s", 1)
 ```
 ```vb.net
 Dim RSLT = Await Clnt.DeleteVideo(T_DeleteVideoID.Text)
-
+```
 ```vb.net
 Dim RSLT = Await Clnt.VideoMetadata("x74yyud")
 ```
@@ -38,3 +38,17 @@ Dim RSLT = Await Clnt.APIrateLimits()
             DataGridView1.Rows.Add(RSLT.name, RSLT.id, RSLT.dimension, ConvDur(RSLT.duration), RSLT.format, RSLT.acodec, RSLT.bitrate, ConvSze(RSLT.size), RSLT.vcodec)
         End If
 ```
+```vb.net
+            Dim ScopStr As String = String.Join(" ", [Enum].GetValues(GetType(DailymotionSDK.GetToken.ScopesEnum)).Cast(Of DailymotionSDK.GetToken.ScopesEnum)().Select(Function(x) x.ToString()).ToArray())
+            Dim thUrl = DailymotionSDK.GetToken.By_AddressBar("xxxxxxx65b06", ScopStr)
+            Return thUrl.ToString
+```
+```vb.net
+Dim RSLT = Await Clnt.GetVideoDirectLink("xu7heg")
+```
+```vb.net
+Dim Get_Token = Await DailymotionSDK.GetToken.By_UsernameAndPassword("xxxxf65b06", "xxxxx7b8633f77be87c", RO_Seting.DailymotionUser, RO_Seting.DailymotionPass)
+```
+
+
+
