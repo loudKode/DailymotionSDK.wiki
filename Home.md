@@ -1,5 +1,8 @@
 Welcome to the DailymotionSDK wiki!
 
+## List of functions
+[https://github.com/loudKode/DailymotionSDK/wiki/List-of-functions](https://github.com/loudKode/DailymotionSDK/wiki/List-of-functions)
+
 ```vb.net
 Dim Clnt As DailymotionSDK.IClient = New DailymotionSDK.DClient("accesstoken")
 Dim RSLT = Await Clnt.RemoteUpload("http://unlrvista.org/0/1690.MP4", "videoTitle", Nothing, Nothing, DailymotionSDK.DaMutilities.PrivacyEnum.Public)
