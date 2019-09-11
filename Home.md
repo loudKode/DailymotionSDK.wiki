@@ -1,7 +1,22 @@
 Welcome to the DailymotionSDK wiki!
 
 ## List of functions
-[https://github.com/loudKode/DailymotionSDK/wiki/List-of-functions](https://github.com/loudKode/DailymotionSDK/wiki/List-of-functions)
+* CheckAccessToken
+* RemoteUpload
+* UserInfo
+* ListFeaturesVideos
+* ListVideos
+* DeleteVideo
+* VideoMetadata
+* EditVideo
+* APIrateLimits
+* UploadLocalFile
+* RevokeAccessToken
+* GetVideoDirectLink
+* EditVideoPrivacy
+* AddTag
+* AddToFavorites
+
 
 ## code simple
 **get token**
