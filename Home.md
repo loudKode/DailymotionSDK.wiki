@@ -6,7 +6,7 @@ Welcome to the DailymotionSDK wiki!
 ## code simple
 **get token**
 ```vb.net
- Dim tkn = Await DailymotionSDK.GetToken.By_UsernameAndPassword("apikey", "apisec", "User", "Pass")
+Dim tkn = Await DailymotionSDK.GetToken.By_UsernameAndPassword("apikey", "apisec", "User", "Pass")
 ```
 **set client**
 ```vb.net
