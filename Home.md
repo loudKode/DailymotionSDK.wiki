@@ -1,4 +1,4 @@
-Welcome to the DailymotionSDK wiki!
+## DailymotionSDK
 
 
 `Download:`[https://github.com/loudKode/DailymotionSDK/releases](https://github.com/loudKode/DailymotionSDK/releases)<br>
