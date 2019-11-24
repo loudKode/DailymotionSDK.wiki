@@ -32,7 +32,7 @@
 * AddToFavorites
 
 ## code map
-![https://i.postimg.cc/ryDsV9PY/codemap2.png](https://i.postimg.cc/ryDsV9PY/codemap2.png)
+![https://i.postimg.cc/0vfwCWdx/codemap2.png](https://i.postimg.cc/0vfwCWdx/codemap2.png)
 
 ## code simples
 ```vb.net
