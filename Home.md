@@ -64,47 +64,47 @@
 ```
 ```vb.net
     Async Sub ListMyVideos()
-        Dim result = Await MyClient.ListVideos("my user id - tkn.uid", 1)
+        Dim result = Await MyClient.Me.ListVideos("my user id - tkn.uid", 1)
         For Each vid In result.VideoList
-            DataGridView1.Rows.Add(vid.title, vid.tiny_url, vid.VideoPreview_480p_url, vid.SingleThumb_x240_url)
+            DataGridView1.Rows.Add(vid.name, vid.tiny_url, vid.preview_480p_url, vid.thumbnail_240_url)
         Next
     End Sub
 ```
 ```vb.net
     Async Sub AddVideoTags()
-        Dim result = Await MyClient.AddTag("video id", New List(Of String) From {"tag1", "tag2"})
+        Dim result = Await MyClient.Me.AddTag("video id", New List(Of String) From {"tag1", "tag2"})
     End Sub
 ```
 ```vb.net
     Async Sub AddVideoToFavoriteList()
-        Dim result = Await MyClient.AddToFavorites("video id")
+        Dim result = Await MyClient.Me.Favorites.AddToFavorites("video id")
     End Sub
 ```
 ```vb.net
     Async Sub GetCurrentApiLimitsRate()
-        Dim result = Await MyClient.APIrateLimits()
+        Dim result = Await MyClient.Me.Account.APIrateLimits()
         DataGridView1.Rows.Add(result.UserID, result.limits.video_size, result.limits.video_duration)
     End Sub
 ```
 ```vb.net
     Async Sub DeleteAVideo()
-        Dim result = Await MyClient.DeleteVideo("video id")
+        Dim result = Await MyClient.Me.DeleteVideo("video id")
     End Sub
 ```
 ```vb.net
     Async Sub EditVideoInfo()
-        Dim result = Await MyClient.EditVideo("video id", "new title", New List(Of String) From {"tag1", "tag2"}, ChannelsEnum.animals, PrivacyEnum.Public)
+        Dim result = Await MyClient.Me.Edit("video id", "new title", New List(Of String) From {"tag1", "tag2"}, ChannelsEnum.animals, PrivacyEnum.Public)
     End Sub
 ```
 ```vb.net
     Async Sub VideoDirectUrl()
-        Dim result = Await MyClient.GetVideoDirectLink("video id")
+        Dim result = Await MyClient.General.GetDirectLink("video id")
         DataGridView1.Rows.Add(result.VideoResolutionUrls._720, result.VideoResolutionUrls.MP4_480p, result.VideoResolutionUrls.M3U8_380p)
     End Sub
 ```
 ```vb.net
     Async Sub Upload_Remote()
-        Dim result = Await MyClient.RemoteUpload("https://www.tube.com/video.mp4", "my title", Nothing, Nothing, PrivacyEnum.Private)
+        Dim result = Await MyClient.Me.UploadRemote("https://www.tube.com/video.mp4", "my title", Nothing, Nothing, PrivacyEnum.Private)
     End Sub
 ```
 ```vb.net
@@ -115,6 +115,6 @@
                                                                            ProgressBar1.Value = CInt(ReportClass.ProgressPercentage)
                                                                            Label2.Text = CStr(ReportClass.TextStatus)
                                                                        End Sub)
-        Dim RSLT = Await Clnt.UploadLocalFile("J:\DB\myvideo.mp4", UploadTypes.FilePath, "myvideo.mp4", Nothing, Nothing, PrivacyEnum.Public, _ReportCls, UploadCancellationToken.Token)
+        Dim RSLT = Await Clnt.Me.UploadLocal("J:\DB\myvideo.mp4", UploadTypes.FilePath, "myvideo.mp4", Nothing, Nothing, PrivacyEnum.Public, _ReportCls, UploadCancellationToken.Token)
     End Sub
 ```
