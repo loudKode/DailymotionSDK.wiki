@@ -15,21 +15,91 @@
 
 
 ## List of functions
-* CheckAccessToken
-* RemoteUpload
-* UserInfo
-* ListFeaturesVideos
-* ListVideos
-* DeleteVideo
-* VideoMetadata
-* EditVideo
-* APIrateLimits
-* UploadLocalFile
+** Account
+* CheckInUseAccessToken
 * RevokeAccessToken
-* GetVideoDirectLink
-* EditVideoPrivacy
-* AddTag
-* AddToFavorites
+* UserInfo
+* APIrateLimits
+
+** Authentication
+* By_AddressBar
+* By_VerificationCode
+* By_UsernameAndPassword
+* ExchangingVerificationCode_For_Token
+* RenewExpiredToken
+
+** Channels
+Metadata
+Subscribers
+Videos
+
+** Favorites
+Add
+Remove
+Exists
+
+** Features
+Add
+Remove
+Exists
+
+** General
+GetChannelsList
+GetVimeoDownloadUrls
+GetYoutubeDownloadUrls
+AdvancedVideoSearch
+SearchForAUser
+SearchForAUserByUsername
+VideoMetadata
+VideoDirectLink
+VideoDirectLinkMultiple
+
+** History
+Exists
+Add
+Remove
+
+
+Exists
+LikeVideo
+UnLikeVideo
+Edit
+Delete
+Add
+AddMultiple
+Remove
+ListVideos
+Metadata
+VideosDirectUrls
+VideoExists
+Metadata
+Metadata
+ListLikes
+ListFeatures
+ListFollowers
+ListFollowing
+ListVideos
+ListPlaylists
+ListPlaylistVideos
+SearchPlaylists
+SearchVideos
+Delete
+Metadata
+Edit
+EditChannel
+EditName
+EditTag
+SetThumbnail
+RemovePassword
+SetPassword
+ChangePrivacy
+SchedulingPublicity
+SchedulingLiveStream
+DirectLink
+Add
+Remove
+Exists
+
 
 ## code map
 [HTML](https://dl3.pushbulletusercontent.com/bNk3fMxCWYW8SGChrrIOto0hQrg22pde/adc41-7xwbq.html)
