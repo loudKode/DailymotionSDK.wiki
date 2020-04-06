@@ -59,10 +59,12 @@ Exists
 Add
 Remove
 
-
+** Likes
 Exists
 LikeVideo
 UnLikeVideo
+
+** Playlist
 Edit
 Delete
 Add
@@ -72,7 +74,8 @@ ListVideos
 Metadata
 VideosDirectUrls
 VideoExists
-Metadata
+
+** User
 Metadata
 ListLikes
 ListFeatures
@@ -83,6 +86,8 @@ ListPlaylists
 ListPlaylistVideos
 SearchPlaylists
 SearchVideos
+
+** Videos
 Delete
 Metadata
 Edit
@@ -96,6 +101,8 @@ ChangePrivacy
 SchedulingPublicity
 SchedulingLiveStream
 DirectLink
+
+** WatchLater
 Add
 Remove
 Exists
