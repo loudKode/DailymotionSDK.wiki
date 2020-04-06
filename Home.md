@@ -15,97 +15,97 @@
 
 
 ## List of functions
-** Account
-* CheckInUseAccessToken
-* RevokeAccessToken
-* UserInfo
-* APIrateLimits
+**Account**
+> * CheckInUseAccessToken
+> * RevokeAccessToken
+> * UserInfo
+> * APIrateLimits
 
-** Authentication
-* By_AddressBar
-* By_VerificationCode
-* By_UsernameAndPassword
-* ExchangingVerificationCode_For_Token
-* RenewExpiredToken
+**Authentication**
+> * By_AddressBar
+> * By_VerificationCode
+> * By_UsernameAndPassword
+> * ExchangingVerificationCode_For_Token
+> * RenewExpiredToken
 
-** Channels
-Metadata
-Subscribers
-Videos
+**Channels**
+* Metadata
+* Subscribers
+* Videos
 
-** Favorites
-Add
-Remove
-Exists
+**Favorites**
+* Add
+* Remove
+* Exists
 
-** Features
-Add
-Remove
-Exists
+**Features**
+* Add
+* Remove
+* Exists
 
-** General
-GetChannelsList
-GetVimeoDownloadUrls
-GetYoutubeDownloadUrls
-AdvancedVideoSearch
-SearchForAUser
-SearchForAUserByUsername
-VideoMetadata
-VideoDirectLink
-VideoDirectLinkMultiple
+**General**
+* GetChannelsList
+* GetVimeoDownloadUrls
+* GetYoutubeDownloadUrls
+* AdvancedVideoSearch
+* SearchForAUser
+* SearchForAUserByUsername
+* VideoMetadata
+* VideoDirectLink
+* VideoDirectLinkMultiple
 
-** History
-Exists
-Add
-Remove
+**History**
+* Exists
+* Add
+* Remove
 
-** Likes
-Exists
-LikeVideo
-UnLikeVideo
+**Likes**
+* Exists
+* LikeVideo
+* UnLikeVideo
 
-** Playlist
-Edit
-Delete
-Add
-AddMultiple
-Remove
-ListVideos
-Metadata
-VideosDirectUrls
-VideoExists
+**Playlist**
+* Edit
+* Delete
+* Add
+* AddMultiple
+* Remove
+* ListVideos
+* Metadata
+* VideosDirectUrls
+* VideoExists
 
-** User
-Metadata
-ListLikes
-ListFeatures
-ListFollowers
-ListFollowing
-ListVideos
-ListPlaylists
-ListPlaylistVideos
-SearchPlaylists
-SearchVideos
+**User**
+* Metadata
+* ListLikes
+* ListFeatures
+* ListFollowers
+* ListFollowing
+* ListVideos
+* ListPlaylists
+* ListPlaylistVideos
+* SearchPlaylists
+* SearchVideos
 
-** Videos
-Delete
-Metadata
-Edit
-EditChannel
-EditName
-EditTag
-SetThumbnail
-RemovePassword
-SetPassword
-ChangePrivacy
-SchedulingPublicity
-SchedulingLiveStream
-DirectLink
+**Videos**
+* Delete
+* Metadata
+* Edit
+* EditChannel
+* EditName
+* EditTag
+* SetThumbnail
+* RemovePassword
+* SetPassword
+* ChangePrivacy
+* SchedulingPublicity
+* SchedulingLiveStream
+* DirectLink
 
-** WatchLater
-Add
-Remove
-Exists
+**WatchLater**
+* Add
+* Remove
+* Exists
 
 
 ## code map
