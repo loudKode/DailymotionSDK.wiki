@@ -29,83 +29,83 @@
 > * RenewExpiredToken
 
 **Channels**
-* Metadata
-* Subscribers
-* Videos
+> * Metadata
+> * Subscribers
+> * Videos
 
 **Favorites**
-* Add
-* Remove
-* Exists
+> * Add
+> * Remove
+> * Exists
 
 **Features**
-* Add
-* Remove
-* Exists
+> * Add
+> * Remove
+> * Exists
 
 **General**
-* GetChannelsList
-* GetVimeoDownloadUrls
-* GetYoutubeDownloadUrls
-* AdvancedVideoSearch
-* SearchForAUser
-* SearchForAUserByUsername
-* VideoMetadata
-* VideoDirectLink
-* VideoDirectLinkMultiple
+> * GetChannelsList
+> * GetVimeoDownloadUrls
+> * GetYoutubeDownloadUrls
+> * AdvancedVideoSearch
+> * SearchForAUser
+> * SearchForAUserByUsername
+> * VideoMetadata
+> * VideoDirectLink
+> * VideoDirectLinkMultiple
 
 **History**
-* Exists
-* Add
-* Remove
+> * Exists
+> * Add
+> * Remove
 
 **Likes**
-* Exists
-* LikeVideo
-* UnLikeVideo
+> * Exists
+> * LikeVideo
+> * UnLikeVideo
 
 **Playlist**
-* Edit
-* Delete
-* Add
-* AddMultiple
-* Remove
-* ListVideos
-* Metadata
-* VideosDirectUrls
-* VideoExists
+> * Edit
+> * Delete
+> * Add
+> * AddMultiple
+> * Remove
+> * ListVideos
+> * Metadata
+> * VideosDirectUrls
+> * VideoExists
 
 **User**
-* Metadata
-* ListLikes
-* ListFeatures
-* ListFollowers
-* ListFollowing
-* ListVideos
-* ListPlaylists
-* ListPlaylistVideos
-* SearchPlaylists
-* SearchVideos
+> * Metadata
+> * ListLikes
+> * ListFeatures
+> * ListFollowers
+> * ListFollowing
+> * ListVideos
+> * ListPlaylists
+> * ListPlaylistVideos
+> * SearchPlaylists
+> * SearchVideos
 
 **Videos**
-* Delete
-* Metadata
-* Edit
-* EditChannel
-* EditName
-* EditTag
-* SetThumbnail
-* RemovePassword
-* SetPassword
-* ChangePrivacy
-* SchedulingPublicity
-* SchedulingLiveStream
-* DirectLink
+> * Delete
+> * Metadata
+> * Edit
+> * EditChannel
+> * EditName
+> * EditTag
+> * SetThumbnail
+> * RemovePassword
+> * SetPassword
+> * ChangePrivacy
+> * SchedulingPublicity
+> * SchedulingLiveStream
+> * DirectLink
 
 **WatchLater**
-* Add
-* Remove
-* Exists
+> * Add
+> * Remove
+> * Exists
 
 
 ## code map
