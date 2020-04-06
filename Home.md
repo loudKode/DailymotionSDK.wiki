@@ -140,7 +140,7 @@ Await dcnt.Users("user_id").Metadata
 Await dcnt.Users("user_id").SearchPlaylists("myplay")
 Await dcnt.Users("user_id").SearchVideos("myvid", SearchTypesEnum.Contains)
 
-
+''General
 Await dcnt.General.AdvancedVideoSearch("emy", SearchTypesEnum.Contains, New DailymotionSDK.GeneralClient.SearchOption With {.Channel = ChannelsEnum.shortfilms, .ShorterThan_Mins = TimeSpan.FromMinutes(2)}, VideoSortEnum.recent, 40, 1)
 Await dcnt.General.GetChannelsList
 Await dcnt.General.GetVimeoDownloadUrls("http_vimeo")
